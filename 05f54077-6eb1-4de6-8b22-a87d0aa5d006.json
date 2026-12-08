@@ -41,7 +41,54 @@
         "thumbnail_url": "https://raw.githubusercontent.com/kalebddelk/customahlcgcards-uss/main/05f54077-6eb1-4de6-8b22-a87d0aa5d006/472aad47-8c58-499b-84a8-aec6c4f4079d_thumbnail.webp",
         "back_image_url": "https://raw.githubusercontent.com/kalebddelk/customahlcgcards-uss/main/05f54077-6eb1-4de6-8b22-a87d0aa5d006/472aad47-8c58-499b-84a8-aec6c4f4079d_back.webp",
         "back_thumbnail_url": "https://raw.githubusercontent.com/kalebddelk/customahlcgcards-uss/main/05f54077-6eb1-4de6-8b22-a87d0aa5d006/472aad47-8c58-499b-84a8-aec6c4f4079d_back_thumbnail.webp",
-        "deck_requirements": "size:30, card:bce60f5f-3336-47b6-a6c8-628405922ffe, card:13597c81-6334-43f7-bbd6-04c80c0b7c93, card:7c1eff5d-997b-4743-8aa3-48ba4ce485ca, card:f6bbdabe-6ef1-4b57-b423-db0976e26c47, card:9181db42-844a-49f8-b757-30d65075fe82, random:subtype:basicweakness"
+        "deck_requirements": "size:30, card:bce60f5f-3336-47b6-a6c8-628405922ffe, card:13597c81-6334-43f7-bbd6-04c80c0b7c93, card:7c1eff5d-997b-4743-8aa3-48ba4ce485ca, card:f6bbdabe-6ef1-4b57-b423-db0976e26c47, card:9181db42-844a-49f8-b757-30d65075fe82, random:subtype:basicweakness",
+        "deck_options": [
+          {
+            "faction": [
+              "survivor"
+            ],
+            "level": {
+              "min": 0,
+              "max": 3
+            }
+          },
+          {
+            "faction": [
+              "neutral"
+            ],
+            "level": {
+              "min": 0,
+              "max": 5
+            }
+          },
+          {
+            "trait": [
+              "science"
+            ],
+            "level": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          {
+            "text": [
+              "Test \\[(willpower|intellect|combat|agility)\\] \\(0\\)"
+            ],
+            "level": {
+              "min": 0,
+              "max": 5
+            }
+          },
+          {
+            "type": [
+              "asset"
+            ],
+            "trait": [
+              "ally"
+            ],
+            "not": true
+          }
+        ]
       },
       {
         "code": "bce60f5f-3336-47b6-a6c8-628405922ffe",
